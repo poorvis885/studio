@@ -129,7 +129,13 @@ JWT_SECRET=your_jwt_secret
 
 ## 📸 Screenshots
 
-*Add screenshots of Login, Meeting Room, Chat, and Screen Sharing UI here.*
+<img width="1724" height="863" alt="Screenshot 2025-12-17 131530" src="https://github.com/user-attachments/assets/480e0ec0-5423-4b21-8f40-cce9f758b4f5" />
+
+<img width="1742" height="848" alt="Screenshot 2025-12-17 131539" src="https://github.com/user-attachments/assets/096a2933-2459-4153-ad95-e7222704ce2b" />
+
+<img width="1637" height="901" alt="Screenshot 2025-12-17 131556" src="https://github.com/user-attachments/assets/04305851-1b95-48af-b47c-976ca78436ca" />
+
+<img width="1708" height="551" alt="Screenshot 2025-12-17 131626" src="https://github.com/user-attachments/assets/9a8472f1-a0ee-4c89-9b79-e9b1ac24eae7" />
 
 ---
 

@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A group of diverse people in a video conference call grid, smiling and interacting.",
+      "imageUrl": "https://images.unsplash.com/photo-1588873281272-14886ba1f737?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2aWRlbyUyMGNhbGx8ZW58MHx8fHwxNzY1OTUwOTM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "video call"
+    },
+    {
+      "id": "feature-1",
+      "description": "A professional presenting slides during a video call, showcasing the screen sharing feature.",
+      "imageUrl": "https://images.unsplash.com/photo-1758274252505-3e1403987491?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2NyZWVuJTIwc2hhcmluZ3xlbnwwfHx8fDE3NjU5NTA5Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "screen sharing"
+    },
+    {
+      "id": "feature-2",
+      "description": "A close-up of a chat interface within a video call, with messages being exchanged.",
+      "imageUrl": "https://images.unsplash.com/photo-1753162657329-beced5a7f63f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGF0JTIwaW50ZXJmYWNlfGVufDB8fHx8MTc2NTk0NTQ4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chat interface"
+    },
+    {
+      "id": "participant-1",
+      "description": "Profile picture of a smiling woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1592621385612-4d7129426394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY1ODM0NTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "participant-2",
+      "description": "Profile picture of a man with glasses.",
+      "imageUrl": "https://images.unsplash.com/photo-1714356333088-45a9ba618365?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuJTIwZ2xhc3Nlc3xlbnwwfHx8fDE3NjU5MTY0MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "participant-3",
+      "description": "Profile picture of a person looking thoughtfully.",
+      "imageUrl": "https://images.unsplash.com/photo-1518644730709-0835105d9daa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjB0aGlua2luZ3xlbnwwfHx8fDE3NjU5MjYwOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person thinking"
+    },
+    {
+      "id": "participant-4",
+      "description": "Profile picture of a smiling man.",
+      "imageUrl": "https://images.unsplash.com/photo-1623184663110-89ba5b565eb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2NTg2NjU1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "video-placeholder-1",
+      "description": "Abstract gradient background to use as a video feed placeholder.",
+      "imageUrl": "https://images.unsplash.com/photo-1579548122080-c35fd6820ecb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGdyYWRpZW50fGVufDB8fHx8MTc2NTgyNzk1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract gradient"
+    },
+    {
+      "id": "video-placeholder-2",
+      "description": "Abstract nature scene to use as a video feed placeholder.",
+      "imageUrl": "https://images.unsplash.com/photo-1494984919432-bce29ee84bb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxuYXR1cmUlMjBzY2VuZXxlbnwwfHx8fDE3NjU5NTA5Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nature scene"
+    },
+    {
+      "id": "video-placeholder-3",
+      "description": "Abstract architectural image to use as a video feed placeholder.",
+      "imageUrl": "https://images.unsplash.com/photo-1531591022136-eb8b0da1e6d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhcmNoaXRlY3R1cmUlMjBhYnN0cmFjdHxlbnwwfHx8fDE3NjU5NTA5Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architecture abstract"
+    },
+    {
+      "id": "video-placeholder-4",
+      "description": "Colorful abstract shapes to use as a video feed placeholder.",
+      "imageUrl": "https://images.unsplash.com/photo-1605106702842-01a887a31122?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYnN0cmFjdCUyMHNoYXBlc3xlbnwwfHx8fDE3NjU5MDU0MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract shapes"
+    }
+  ]
 }
